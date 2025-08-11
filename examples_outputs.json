@@ -1,0 +1,17 @@
+[
+    {
+        "query": "What is the main idea behind the Attention mechanism?",
+        "retrieved_context": "The Attention mechanism allows the model to focus on relevant parts of the input sequence when producing each output, improving long-range dependency handling.",
+        "generated_answer": "The Attention mechanism dynamically weights input tokens based on relevance, enabling better capture of dependencies across the sequence."
+    },
+    {
+        "query": "Who are the authors of 'Attention is All You Need'?",
+        "retrieved_context": "Authors include Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz Kaiser, and Illia Polosukhin.",
+        "generated_answer": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia Polosukhin."
+    },
+    {
+        "query": "What are the advantages of the Transformer model over RNNs?",
+        "retrieved_context": "Transformers process sequences in parallel, reducing training time, and use Attention to capture global dependencies without relying on recurrence.",
+        "generated_answer": "They enable parallel training, capture global dependencies effectively, and eliminate the sequential bottleneck of RNNs."
+    }
+]
