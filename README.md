@@ -6,7 +6,6 @@ The goal was to build everything from scratch using only a limited set of allowe
 The task was based on the paper **"Attention is All You Need"**, so the system reads the paper, breaks it down into smaller pieces (both text and images), and then tries to answer natural language queries by retrieving the most relevant parts and generating an answer.
 
 ---
-
 ## My Approach
 
 I broke the project into 5 main parts:
